@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+!.env.example
+var/
+data/*.csv
+artifacts/*
+!artifacts/.gitkeep

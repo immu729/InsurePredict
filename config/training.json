@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "holdout_folds": 5,
+  "calibration_folds": 5,
+  "cv_folds": 3,
+  "jobs": 3,
+  "forest_trees": 100,
+  "selection_metric": "average_precision",
+  "decision_rule": "maximize_f1_on_calibration_split"
+}

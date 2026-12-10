@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Vehicle insurance cross-sell prediction and model analytics.">
+  <title>Overview · InsurePredict</title>
+  <link rel="icon" href="/static/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/dashboard.css">
+  <script type="module" src="/static/dashboard.js"></script>
+</head>
+<body>
+  <a href="#content" class="skip">Skip to content</a>
+  <aside class="sidebar" id="sidebar" aria-label="Workspace sidebar">
+    <a class="brand" href="/">
+      <img src="/static/mark.svg" alt="" width="38" height="38">
+      <span>Insure<span class="brand-blue">Predict</span><small>Insurance Intelligence</small></span>
+    </a>
+    <nav id="navigation" aria-label="Main navigation"></nav>
+    <div class="sidebar-bottom">
+      <div id="system-status" class="system-status"><span class="light pending"></span><span>Checking model…</span></div>
+      <a href="/docs" class="side-doc" id="side-doc">API documentation</a>
+    </div>
+  </aside>
+  <div class="shell">
+    <header class="topbar">
+      <div class="breadcrumb">
+        <button class="icon-btn mobile-toggle" id="mobile-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation"></button>
+        <span class="crumb-root">Workspace</span><span class="crumb-slash">/</span><strong id="breadcrumb"></strong>
+      </div>
+      <div class="top-actions">
+        <span class="live-label" id="top-status"><span class="light pending"></span><span>Connecting</span></span>
+        <a class="icon-btn docs-link" href="/docs" aria-label="API documentation" title="API documentation" id="docs-link"></a>
+      </div>
+    </header>
+    <main id="content" tabindex="-1"><p class="loading">Loading workspace…</p></main>
+  </div>
+  <button id="scrim" class="scrim" hidden aria-label="Close navigation"></button>
+</body>
+</html>
